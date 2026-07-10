@@ -2,7 +2,7 @@
 
 
 
-This dashboard offers visualizations of a superstore business selling three primary categories: Furniture, Office Supplies and Technology, from 2014 to 2017 in the United States. 
+This dashboard offers visualizations of a superstore business selling three primary categories: Furniture, Office Supplies and Technology, from 2014 to 2017 in the United States. Using a dataset from Kaggle (https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting/code)
 
 
 
